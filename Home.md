@@ -1,5 +1,5 @@
 ### Welcome to the **Venus** wiki!
 
-<img align="right" src="imgur.com/oBvK0TX?size=1024" style="border:20px solid;border-radius:50px;" height="200" width="200">
+<img align="right" src="https://imgur.com/oBvK0TX" style="border:20px solid;border-radius:50px;" height="200" width="200">
 
 ## ℹ [[About Venus]]
