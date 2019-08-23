@@ -3,7 +3,7 @@
 ### ℹ [[About Venus]]
 
 
-### 📥 [Support Server](soon)
+### 📥 [Support Server](1.0 soon)
 
 ---
 
